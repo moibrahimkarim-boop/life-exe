@@ -1,0 +1,119 @@
+<canvas id="view" aria-label="The world"></canvas>
+<div id="fx" aria-hidden="true"></div>
+<div id="corners" aria-hidden="true"><i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i></div>
+
+<section id="sLoad" class="screen on" aria-live="polite">
+  <canvas id="loadFx"></canvas>
+  <div class="load">
+    <div class="load-logo">LIFE.EXE</div>
+    <div class="blocks" id="blocks"></div>
+    <div class="pct" id="pct">0%</div>
+    <div class="load-msg" id="loadMsg">Growing creatures</div>
+  </div>
+</section>
+
+<section id="sTitle" class="screen">
+  <div class="title-wrap">
+    <h1 class="logo" aria-label="LIFE.EXE"><span>LIFE</span><span class="dot">.</span><span>EXE</span><span class="shine" aria-hidden="true">LIFE.EXE</span></h1>
+    <p class="tagline"><span id="tag"></span><i class="caret"></i></p>
+    <nav class="bigmenu" id="titleMenu">
+      <button data-go="play"><i class="parrow"></i>Play</button>
+      <button data-go="book"><i class="parrow"></i>Creatures</button>
+      <button data-go="guide"><i class="parrow"></i>Guide</button>
+      <button data-go="options"><i class="parrow"></i>Options</button>
+    </nav>
+  </div>
+  <div class="title-foot"><span class="pix">A MINDWARE PROJECT</span><a class="pix tlink" href="https://www.tiktok.com/@mindwarelab0" target="_blank" rel="noopener">TIKTOK @MINDWARELAB0</a><span class="pix">&copy; 2026 MINDWARE. ALL RIGHTS RESERVED. V0.4</span></div>
+</section>
+
+<section id="sWorlds" class="screen menu-screen">
+  <div class="mwrap">
+    <h2 class="huge">Worlds</h2>
+    <div id="worldList" class="worlds"></div>
+    <div class="mbar">
+      <button class="btn primary" id="wPlay">Play world</button>
+      <button class="btn" id="wNew">New world</button>
+      <button class="btn" id="wDelete">Delete</button>
+      <button class="btn ghost" id="wBack">Back</button>
+    </div>
+  </div>
+</section>
+
+<section id="sCreate" class="screen menu-screen">
+  <div class="mwrap">
+    <h2 class="huge">New world</h2>
+    <div class="form">
+      <label class="row"><span class="flab">Name</span><input id="cName" maxlength="28" spellcheck="false" autocomplete="off"></label>
+      <div class="row"><span class="flab">Mode</span><div class="seg" id="cMode"></div></div>
+      <div class="row"><span class="flab">World</span><div class="seg" id="cType"></div></div>
+      <div class="row"><span class="flab">Start with</span><div class="seg" id="cStart"></div></div>
+      <div class="row" id="cPickRow"><span class="flab">Species</span><div class="pickgrid" id="cPick"></div></div>
+      <div class="row" id="cPopRow"><span class="flab">Population</span><div class="slider"><input type="range" id="cPop" min="40" max="400" step="10"><b class="pix" id="cPopV"></b></div></div>
+      <div class="row"><span class="flab">Mutation</span><div class="seg" id="cMut"></div></div>
+      <div class="row"><span class="flab">Sunlight</span><div class="seg" id="cSun"></div></div>
+      <label class="row"><span class="flab">Seed</span><span class="seedbox"><input id="cSeed" inputmode="numeric" autocomplete="off"><button class="btn sm" id="cDice" type="button">New seed</button></span></label>
+    </div>
+    <div class="mbar"><button class="btn primary" id="cGo">Create world</button><button class="btn ghost" id="cBack">Back</button></div>
+  </div>
+</section>
+
+<section id="sGame" class="screen">
+  <header id="ribbon" class="panel">
+    <button class="mark" id="rbMenu" title="Menu (Esc)">L<span>.</span>EXE</button>
+    <nav class="tabs" id="tabs">
+      <button data-tab="home" class="on">Home</button>
+      <button data-tab="creatures">Creatures</button>
+      <button data-tab="world">World</button>
+      <button data-tab="view">View</button>
+    </nav>
+    <div class="tools" id="tools"></div>
+    <div class="day"><span class="pix" id="dayN">DAY 0</span><i class="daybar"><i id="dayFill"></i></i></div>
+    <button class="rb-fold" id="rbFold" title="Fold the ribbon">...</button>
+  </header>
+  <div id="toasts"></div>
+  <aside id="card" class="panel side" aria-label="Creature"></aside>
+  <aside id="log" class="panel side left" aria-label="Log">
+    <button class="xclose" id="logClose" title="Close">x</button>
+    <div class="loghead"><b>Log</b></div>
+    <canvas id="spark" width="600" height="108"></canvas>
+    <div class="loglist" id="logList"></div>
+  </aside>
+  <footer id="dock">
+    <div class="stats panel" id="stats"></div>
+    <div class="radar panel" title="Radar: click to travel"><canvas id="radar" width="256" height="256"></canvas></div>
+  </footer>
+  <div id="picker" class="overlay">
+    <div class="pickpanel panel">
+      <div class="pickhead"><b>All 49 creatures</b><input id="pickQ" placeholder="Find a creature" autocomplete="off"><button class="btn sm ghost" id="pickClose">Close</button></div>
+      <div class="pickbody" id="pickBody"></div>
+    </div>
+  </div>
+  <div id="pause" class="overlay">
+    <div class="pausewrap">
+      <div class="kicker" id="pauseKick">PAUSED</div>
+      <nav class="bigmenu" id="pauseMenu">
+        <button data-p="resume"><i class="parrow"></i>Resume</button>
+        <button data-p="save"><i class="parrow"></i>Save</button>
+        <button data-p="guide"><i class="parrow"></i>Guide</button>
+        <button data-p="options"><i class="parrow"></i>Options</button>
+        <button data-p="quit"><i class="parrow"></i>Save and quit</button>
+        <button data-p="drop"><i class="parrow"></i>Quit without saving</button>
+      </nav>
+    </div>
+  </div>
+</section>
+
+<section id="sGuide" class="overlay">
+  <nav class="gside" id="gSide"></nav>
+  <main class="gmain" id="gMain"><div class="gdoc" id="gDoc"></div></main>
+  <button class="btn sm gclose" id="gClose">Close guide</button>
+</section>
+
+<section id="sOptions" class="overlay">
+  <div class="mwrap">
+    <h2 class="huge">Options</h2>
+    <div id="optRows"></div>
+    <div class="mbar"><button class="btn primary" id="optDone">Done</button></div>
+  </div>
+</section>
+<canvas id="dissolve" aria-hidden="true"></canvas>

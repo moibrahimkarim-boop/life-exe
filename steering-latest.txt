@@ -1,0 +1,5 @@
+seed 101: day 0 mean 0.31 (strong steerers 21%)  →  day 30 mean 0.99 (strong steerers 98%)
+seed 202: day 0 mean 0.32 (strong steerers 24%)  →  day 30 mean 0.98 (strong steerers 98%)
+seed 303: day 0 mean 0.32 (strong steerers 24%)  →  day 30 mean 0.98 (strong steerers 96%)
+seed 404: day 0 mean 0.34 (strong steerers 25%)  →  day 30 mean 0.97 (strong steerers 97%)
+seed 505: day 0 mean 0.38 (strong steerers 29%)  →  day 30 mean 0.95 (strong steerers 94%)

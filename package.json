@@ -1,0 +1,14 @@
+{
+  "name": "life-exe",
+  "version": "0.4.0",
+  "private": true,
+  "description": "LIFE.EXE, a MINDWARE project: an evolution game where creatures with tiny neural networks learn to survive.",
+  "scripts": {
+    "test": "node --test test/engine.test.cjs",
+    "build": "node tools/build-web.cjs",
+    "build:site": "node tools/build-site.cjs"
+  },
+  "devDependencies": { "esbuild": "^0.24.0" },
+  "license": "UNLICENSED",
+  "author": "MINDWARE"
+}

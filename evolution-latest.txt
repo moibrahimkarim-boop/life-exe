@@ -1,0 +1,26 @@
+evolution seed 101 done
+evolution seed 202 done
+evolution seed 303 done
+evolution seed 404 done
+evolution seed 505 done
+no-mutation seed 101 done
+no-mutation seed 202 done
+no-mutation seed 303 done
+no-mutation seed 404 done
+no-mutation seed 505 done
+
+WITH MUTATION — food eaten alone in arena (1800 ticks, mean of 4 arenas), 60 genomes each
+seed 101: day 0 1.5 ± 3.2  →  day 30 47.3 ± 19.4  diff 95% CI [40.9, 50.5]  survival 931.2 → 1670.3 ticks  gen 26  speed 2.09→2.29  sensor 90.6→79.2
+seed 202: day 0 1.6 ± 3.9  →  day 30 34.3 ± 19.3  diff 95% CI [27.8, 37.6]  survival 919.6 → 1651.4 ticks  gen 32  speed 2.06→2.50  sensor 89.8→95.6
+seed 303: day 0 1.7 ± 5.1  →  day 30 13.5 ± 10.5  diff 95% CI [9.1, 14.8]  survival 925.1 → 1487.6 ticks  gen 26  speed 2.15→1.95  sensor 88.6→109.3
+seed 404: day 0 1.1 ± 2.9  →  day 30 17.9 ± 15.6  diff 95% CI [13.0, 21.0]  survival 870.1 → 1457.7 ticks  gen 28  speed 2.14→2.82  sensor 89.7→106.1
+seed 505: day 0 3.2 ± 7.5  →  day 30 34.4 ± 26.3  diff 95% CI [24.5, 38.2]  survival 967.2 → 1588.2 ticks  gen 28  speed 2.14→1.89  sensor 91.3→82.0
+
+NO MUTATION (selection only) — food eaten alone in arena (1800 ticks, mean of 4 arenas), 60 genomes each
+seed 101: day 0 1.5 ± 3.2  →  day 30 19.3 ± 0.0  diff 95% CI [16.8, 18.5]  survival 931.2 → 1494.8 ticks  gen 24  speed 2.09→2.23  sensor 90.6→81.2
+seed 202: day 0 1.6 ± 3.9  →  day 30 5.2 ± 4.0  diff 95% CI [2.2, 5.0]  survival 919.6 → 1345.9 ticks  gen 27  speed 2.06→1.85  sensor 89.8→86.3
+seed 303: day 0 1.7 ± 5.1  →  day 30 6.8 ± 9.0  diff 95% CI [2.7, 7.9]  survival 925.1 → 1266.7 ticks  gen 29  speed 2.15→2.13  sensor 88.6→89.5
+seed 404: day 0 1.1 ± 2.9  →  day 30 4.5 ± 6.0  diff 95% CI [1.8, 5.1]  survival 870.1 → 1040.5 ticks  gen 29  speed 2.14→2.74  sensor 89.7→97.1
+seed 505: day 0 3.2 ± 7.5  →  day 30 27.1 ± 6.9  diff 95% CI [21.3, 26.1]  survival 967.2 → 1800.0 ticks  gen 38  speed 2.14→1.97  sensor 91.3→84.0
+
+ms 300361

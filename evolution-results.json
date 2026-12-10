@@ -1,0 +1,213 @@
+{
+  "days": 30,
+  "worldSeeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "arenaSeeds": [
+    9001,
+    9002,
+    9003,
+    9004
+  ],
+  "sample": 60,
+  "arenaTicks": 1800,
+  "evolution": [
+    {
+      "seed": 101,
+      "initialEaten": 1.475,
+      "initialSd": 3.243213252838893,
+      "evolvedEaten": 47.266666666666666,
+      "evolvedSd": 19.361353404390854,
+      "ci": [
+        40.93333333333333,
+        50.483333333333334
+      ],
+      "initialSurvive": 931.2333333333333,
+      "evolvedSurvive": 1670.2791666666667,
+      "population": 645,
+      "maxGen": 26,
+      "meanSpeed0": 2.08945075121553,
+      "meanSpeed": 2.293493460053931,
+      "meanSensor0": 90.57988763445367,
+      "meanSensor": 79.21887152929031
+    },
+    {
+      "seed": 202,
+      "initialEaten": 1.5958333333333334,
+      "initialSd": 3.9273302665549887,
+      "evolvedEaten": 34.333333333333336,
+      "evolvedSd": 19.274316947308684,
+      "ci": [
+        27.75,
+        37.5875
+      ],
+      "initialSurvive": 919.6125,
+      "evolvedSurvive": 1651.425,
+      "population": 527,
+      "maxGen": 32,
+      "meanSpeed0": 2.0637779459923817,
+      "meanSpeed": 2.49535746414285,
+      "meanSensor0": 89.81210149001951,
+      "meanSensor": 95.57685420321869
+    },
+    {
+      "seed": 303,
+      "initialEaten": 1.6583333333333334,
+      "initialSd": 5.060851461377257,
+      "evolvedEaten": 13.504166666666666,
+      "evolvedSd": 10.472572295297175,
+      "ci": [
+        9.133333333333333,
+        14.7625
+      ],
+      "initialSurvive": 925.0875,
+      "evolvedSurvive": 1487.6458333333333,
+      "population": 592,
+      "maxGen": 26,
+      "meanSpeed0": 2.151544847004892,
+      "meanSpeed": 1.9515989606391584,
+      "meanSensor0": 88.60685501868527,
+      "meanSensor": 109.29734640055271
+    },
+    {
+      "seed": 404,
+      "initialEaten": 1.0541666666666667,
+      "initialSd": 2.9440732141703747,
+      "evolvedEaten": 17.941666666666666,
+      "evolvedSd": 15.600709367473058,
+      "ci": [
+        13.041666666666666,
+        21
+      ],
+      "initialSurvive": 870.1166666666667,
+      "evolvedSurvive": 1457.7458333333334,
+      "population": 529,
+      "maxGen": 28,
+      "meanSpeed0": 2.1421345488176056,
+      "meanSpeed": 2.8187047707427166,
+      "meanSensor0": 89.65795736076932,
+      "meanSensor": 106.11375728805774
+    },
+    {
+      "seed": 505,
+      "initialEaten": 3.1625,
+      "initialSd": 7.504070223235802,
+      "evolvedEaten": 34.3875,
+      "evolvedSd": 26.298096575124525,
+      "ci": [
+        24.516666666666666,
+        38.170833333333334
+      ],
+      "initialSurvive": 967.2041666666667,
+      "evolvedSurvive": 1588.2125,
+      "population": 592,
+      "maxGen": 28,
+      "meanSpeed0": 2.1386427696790387,
+      "meanSpeed": 1.8853040894663229,
+      "meanSensor0": 91.2914078165777,
+      "meanSensor": 81.9968428871842
+    }
+  ],
+  "noMutation": [
+    {
+      "seed": 101,
+      "initialEaten": 1.475,
+      "initialSd": 3.243213252838893,
+      "evolvedEaten": 19.25,
+      "evolvedSd": 0,
+      "ci": [
+        16.833333333333332,
+        18.504166666666666
+      ],
+      "initialSurvive": 931.2333333333333,
+      "evolvedSurvive": 1494.75,
+      "population": 621,
+      "maxGen": 24,
+      "meanSpeed0": 2.08945075121553,
+      "meanSpeed": 2.225152195617531,
+      "meanSensor0": 90.57988763445367,
+      "meanSensor": 81.22737418860197
+    },
+    {
+      "seed": 202,
+      "initialEaten": 1.5958333333333334,
+      "initialSd": 3.9273302665549887,
+      "evolvedEaten": 5.158333333333333,
+      "evolvedSd": 3.980611556228758,
+      "ci": [
+        2.1666666666666665,
+        4.966666666666667
+      ],
+      "initialSurvive": 919.6125,
+      "evolvedSurvive": 1345.8541666666667,
+      "population": 678,
+      "maxGen": 27,
+      "meanSpeed0": 2.0637779459923817,
+      "meanSpeed": 1.8547221828772682,
+      "meanSensor0": 89.81210149001951,
+      "meanSensor": 86.32739880276091
+    },
+    {
+      "seed": 303,
+      "initialEaten": 1.6583333333333334,
+      "initialSd": 5.060851461377257,
+      "evolvedEaten": 6.8125,
+      "evolvedSd": 9.041526724424065,
+      "ci": [
+        2.7125,
+        7.8625
+      ],
+      "initialSurvive": 925.0875,
+      "evolvedSurvive": 1266.7375,
+      "population": 666,
+      "maxGen": 29,
+      "meanSpeed0": 2.151544847004892,
+      "meanSpeed": 2.1305010454399267,
+      "meanSensor0": 88.60685501868527,
+      "meanSensor": 89.54630779000362
+    },
+    {
+      "seed": 404,
+      "initialEaten": 1.0541666666666667,
+      "initialSd": 2.9440732141703747,
+      "evolvedEaten": 4.516666666666667,
+      "evolvedSd": 5.956030035628659,
+      "ci": [
+        1.7833333333333332,
+        5.129166666666666
+      ],
+      "initialSurvive": 870.1166666666667,
+      "evolvedSurvive": 1040.4625,
+      "population": 584,
+      "maxGen": 29,
+      "meanSpeed0": 2.1421345488176056,
+      "meanSpeed": 2.742518771900051,
+      "meanSensor0": 89.65795736076932,
+      "meanSensor": 97.05650999006649
+    },
+    {
+      "seed": 505,
+      "initialEaten": 3.1625,
+      "initialSd": 7.504070223235802,
+      "evolvedEaten": 27.054166666666667,
+      "evolvedSd": 6.906471367595212,
+      "ci": [
+        21.29583333333333,
+        26.1375
+      ],
+      "initialSurvive": 967.2041666666667,
+      "evolvedSurvive": 1800,
+      "population": 611,
+      "maxGen": 38,
+      "meanSpeed0": 2.1386427696790387,
+      "meanSpeed": 1.9730352648566265,
+      "meanSensor0": 91.2914078165777,
+      "meanSensor": 84.00770520500278
+    }
+  ],
+  "ms": 300361
+}
